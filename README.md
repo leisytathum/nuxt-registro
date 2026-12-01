@@ -1,7 +1,7 @@
 # Formulario de registro con Nuxt 3
 
 Página web hecha con **Nuxt 3** que captura los datos de un formulario de registro con `v-model`
-y, al presionar **Guardar**, los muestra debajo del formulario.
+y, al presionar **Guardar**, los muestra a la derecha del formulario.
 
 ## Cómo correrlo
 
@@ -53,6 +53,7 @@ En Nuxt, cada archivo dentro de `pages/` se convierte en una ruta automáticamen
   usuario, Aceptó términos: Sí).
 - **Se muestra una copia de los datos** del momento en que se presionó Guardar. Así la información
   mostrada no cambia mientras escribes; para actualizarla se vuelve a presionar Guardar.
-- **Solo se valida el checkbox de términos**, porque es la única validación que pide la actividad.
+- **Se valida el checkbox de términos**, que es lo que pide la actividad.
+- **La edad solo acepta números enteros positivos**: no deja escribir `-`, `+`, `e` ni decimales, y si se pega un valor menor que 1 el campo se borra.
 - Si después de guardar desmarcas los términos y presionas Guardar otra vez, se oculta la información
   y vuelve a salir el mensaje de error.
