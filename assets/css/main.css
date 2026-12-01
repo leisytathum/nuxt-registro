@@ -1,0 +1,19 @@
+:root {
+  --morado: #8b6fd6;
+  --morado-oscuro: #6a4fb8;
+  --morado-claro: #f1ecfd;
+  --texto: #2d2a36;
+  --borde: #d9d2ee;
+  --error: #c0392b;
+}
+
+* { box-sizing: border-box; }
+
+input { accent-color: var(--morado); }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--morado-claro);
+  color: var(--texto);
+}

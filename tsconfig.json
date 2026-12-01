@@ -1,0 +1,4 @@
+{
+  // Lo genera Nuxt automáticamente en la carpeta .nuxt
+  "extends": "./.nuxt/tsconfig.json"
+}
